@@ -8,23 +8,23 @@ El objetivo de esta colección no es simplemente replicar la teoría, sino asent
 
 Este repositorio incluye la resolución de los siguientes laboratorios que completan el curso:
 
-1. **Regresión Lineal (`01_Regresion_Lineal_Taxi.ipynb`)**
+1. **Regresión Lineal (`Regresion_Lineal.py`)**
    * **Objetivo:** Predecir la tarifa de un taxi en Chicago.
    * **Conceptos:** Regresión lineal simple y multivariable, ajuste de hiperparámetros (Learning Rate, Epochs, Batch Size), curvas de pérdida e interpretación del error cuadrático medio (RMSE).
 
-2. **Clasificación Binaria (`02_Clasificacion_Binaria_Arroz.ipynb`)**
+2. **Clasificación Binaria (`Clasificacion.py`)**
    * **Objetivo:** Clasificar dos variedades de arroz (Cammeo vs. Osmancik) según sus dimensiones geométricas.
    * **Conceptos:** Función de activación Sigmoide, entropía cruzada binaria (Binary Crossentropy), umbrales de decisión y análisis de la Matriz de Confusión (Accuracy, Precision, Recall).
 
-3. **Estadística de Datos Numéricos (`03_Estadisticas_Datos_Numericos.ipynb`)**
+3. **Estadística de Datos Numéricos (`Estadisticas_Numericas.py`)**
    * **Objetivo:** Exploración inicial (EDA) del dataset *California Housing*.
    * **Conceptos:** Análisis de distribuciones (sesgo/colas largas), interpretación de cuartiles y detección visual de anomalías mediante histogramas y diagramas de caja (*boxplots*).
 
-4. **Limpieza y Valores Anómalos (`04_Limpieza_y_Valores_Anomalos.ipynb`)**
+4. **Limpieza y Valores Anómalos (`Estadisticas_Numericas_valores_malos.py`)**
    * **Objetivo:** Tratar valores nulos y atípicos extremos (*outliers*) en los datos de viviendas.
    * **Conceptos:** Imputación de datos faltantes (uso de la mediana) y técnica de *Clipping* para acotar valores extremos y mejorar el entrenamiento de futuros modelos.
 
-5. **Equidad y Sesgo en ML (`05_Equidad_y_Sesgo_Adult_Census.ipynb`)**
+5. **Equidad y Sesgo en ML (`Renta_Equitativa.py`)**
    * **Objetivo:** Predecir ingresos (>50K) utilizando el *Adult Census Dataset* y auditar el modelo para detectar prejuicios demográficos.
    * **Conceptos:** Partición de datos por atributos sensibles (género), ajuste de umbrales de decisión en predicciones desequilibradas, y evaluación de sesgo histórico mediante el análisis de discrepancias en la Exactitud, Precisión y Exhaustividad (Recall) entre subgrupos.
 
